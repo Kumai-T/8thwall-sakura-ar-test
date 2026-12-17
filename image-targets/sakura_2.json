@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 0,
+    "width": 1360,
+    "height": 1814,
+    "isRotated": false,
+    "originalWidth": 1361,
+    "originalHeight": 1814
+  },
+  "imagePath": "image-targets/sakura_2_luminance.png",
+  "metadata": null,
+  "name": "sakura_2",
+  "resources": {
+    "originalImage": "sakura_2_original.png",
+    "croppedImage": "sakura_2_cropped.png",
+    "thumbnailImage": "sakura_2_thumbnail.png",
+    "luminanceImage": "sakura_2_luminance.png"
+  },
+  "created": 1797475110724,
+  "updated": 1797475110724
+}
